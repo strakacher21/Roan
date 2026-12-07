@@ -12,7 +12,9 @@ Material:
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - USE_DETAIL_MAPS
   - USE_NORMAL_MAPS
+  - USE_OCCLUSION_MAP
   - USE_SPECULAR
   m_InvalidKeywords: []
   m_LightmapFlags: 4
@@ -30,31 +32,31 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: f644fd5f4c18c484f8dda7e5a92d2da3, type: 3}
-        m_Scale: {x: 2, y: 2}
+        m_Texture: {fileID: 2800000, guid: 635b8c377883e1445ae823a773ce7e1f, type: 3}
+        m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ColorMask:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
+        m_Texture: {fileID: 2800000, guid: 6fbe309b209e11d42a02ec67a236df19, type: 3}
+        m_Scale: {x: 2, y: 2}
         m_Offset: {x: 0, y: 0}
     - _DetailMask:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailNormalMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
+        m_Texture: {fileID: 2800000, guid: 385cf3f4a47e3754187ad8cdc8267284, type: 3}
+        m_Scale: {x: 2, y: 2}
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _GlossMap:
-        m_Texture: {fileID: 2800000, guid: 39b3e978da89c0b449c5e5ba05eab908, type: 3}
+        m_Texture: {fileID: 2800000, guid: 7b7524945c89abf429c4269ade53252d, type: 3}
         m_Scale: {x: 2, y: 2}
         m_Offset: {x: 0, y: 0}
     - _HueShiftMask:
@@ -78,7 +80,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 5b1168a996972c845a1e82e02c5ae98d, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Ramp:
@@ -114,14 +116,14 @@ Material:
     - _Culling: 2
     - _DetailHueShift: 0
     - _DetailMaskChannel: 0
-    - _DetailMode: 0
+    - _DetailMode: 2
     - _DetailNormalMapScale: 1
     - _DetailUV: 0
     - _EmissionHueShift: 0
     - _EmissionStrength: 1
     - _EmissionUV: 0
     - _GlossMapChannel: 0
-    - _GlossStrength: 0.35
+    - _GlossStrength: 1
     - _HueShift: 0
     - _HueShiftMaskChannel: 3
     - _LimitBrightness: 1
@@ -133,7 +135,7 @@ Material:
     - _MinBrightness: 0
     - _OcclusionMapChannel: 1
     - _OcclusionStrength: 1
-    - _Reflectance: 0.4
+    - _Reflectance: 0.5
     - _RimAlbedoTint: 0
     - _RimEnvironmental: 0
     - _RimIntensity: 0.5

@@ -13,15 +13,33 @@ MonoBehaviour:
   m_Name: av Quest & IOS Texture Switcher
   m_EditorClassIdentifier: 
   textures:
-  - texture: {fileID: 2800000, guid: fb14c8e309dbd9842ab31a113dfe8dfb, type: 3}
+  - texture: {fileID: 2800000, guid: a8dcd06702de85f4f8bde31a33d6e748, type: 3}
     maxSize: 1024
-    compression: 3
-  - texture: {fileID: 2800000, guid: be055ebd418b3f84bb751822b8c5d799, type: 3}
+    compression: 2
+  - texture: {fileID: 2800000, guid: 6ab58b32abac0ff45a16be55e7f6d121, type: 3}
     maxSize: 1024
-    compression: 3
-  - texture: {fileID: 2800000, guid: 04ef71a36d799944d8ed439f0107e92b, type: 3}
+    compression: 2
+  - texture: {fileID: 2800000, guid: c81609a5d6582f342930f7dcd8cf67b0, type: 3}
     maxSize: 1024
-    compression: 3
-  - texture: {fileID: 2800000, guid: 06ddf4cfb2122164992598c935fcedcd, type: 3}
+    compression: 2
+  - texture: {fileID: 2800000, guid: 16967e17bbcbfc347bab4407c8a0d776, type: 3}
     maxSize: 1024
-    compression: 3
+    compression: 2
+  - texture: {fileID: 2800000, guid: 107f3577c9b34e44c8d949b7f047c3ea, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: 6fbe309b209e11d42a02ec67a236df19, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: 7b7524945c89abf429c4269ade53252d, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: 385cf3f4a47e3754187ad8cdc8267284, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: 5b1168a996972c845a1e82e02c5ae98d, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: 635b8c377883e1445ae823a773ce7e1f, type: 3}
+    maxSize: 1024
+    compression: 2
