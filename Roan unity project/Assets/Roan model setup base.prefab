@@ -1560,6 +1560,7 @@ MonoBehaviour:
     eyeMovement:
       confidence: 0.2
       excitement: 0.8
+    eyeGazeMode: 0
     leftEye: {fileID: 6943342513899499238}
     rightEye: {fileID: 7054098430902567880}
     eyesLookingStraight:
@@ -2937,6 +2938,13 @@ MonoBehaviour:
     height: 0.0003122669
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
+  enableFaceTracking: 0
+  useAllTrackingKeys: 0
+  faceTrackingMeshes: []
+  faceTrackingBlendshapesSetList: []
+  faceTrackingParameterBehaviors: []
+  visemeDampenMode: 0
+  visemeDampenAmount: 0
 --- !u!114 &192166115873691097
 MonoBehaviour:
   m_ObjectHideFlags: 0
