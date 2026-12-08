@@ -8,5 +8,5 @@ EditorBuildSettings:
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 3ffc4e81fd1e4cf46a29872d7ed5573b,
       type: 2}
-    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: fa2af91a09bcc7c40bc283d8c365ded9,
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 482ae60e2bc9dd542b56030927e5c08d,
       type: 2}

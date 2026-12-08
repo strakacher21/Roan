@@ -417,6 +417,21 @@ PrefabInstance:
       propertyPath: m_ProbeAnchor
       value: 
       objectReference: {fileID: 1251079152672517460}
+    - target: {fileID: 1630794972795428178, guid: eb740f0e558e17a4489fdfb72251b859,
+        type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[13]
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1630794972795428178, guid: eb740f0e558e17a4489fdfb72251b859,
+        type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[14]
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1630794972795428178, guid: eb740f0e558e17a4489fdfb72251b859,
+        type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[17]
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2146440389662944802, guid: eb740f0e558e17a4489fdfb72251b859,
         type: 3}
       propertyPath: m_LocalRotation.w
@@ -1625,7 +1640,7 @@ MonoBehaviour:
         left: {x: 0, y: 0, z: 0, w: 0}
         right: {x: 0, y: 0, z: 0, w: 0}
     eyelidsSkinnedMesh: {fileID: 6285505686932134747}
-    eyelidsBlendshapes: 08000000090000000a000000
+    eyelidsBlendshapes: 0d0000000e00000011000000
   customizeAnimationLayers: 1
   baseAnimationLayers:
   - isEnabled: 0
@@ -2862,80 +2877,80 @@ MonoBehaviour:
     isMirrored: 1
     state: 0
     transform: {fileID: 2034179461728463320}
-    radius: 0.0002375429
-    height: 0.0009501716
-    position: {x: 0.000022736145, y: 0.0008072848, z: 0.000008193874}
-    rotation: {x: 0.7073127, y: 0, z: -0.07952468, w: 0.70241344}
+    radius: 0.00023754315
+    height: 0.0009501726
+    position: {x: -0.000022734894, y: 0.00080728513, z: -0.0000081933385}
+    rotation: {x: -0.7073126, y: 0, z: 0.07952441, w: 0.70241356}
   collider_handL:
     isMirrored: 1
     state: 0
     transform: {fileID: 6939038875490361205}
-    radius: 0.000237543
-    height: 0.000950172
-    position: {x: -0.00002273318, y: 0.000807285, z: 0.000008194195}
-    rotation: {x: 0.7073123, y: 0, z: 0.07952493, w: 0.70241374}
+    radius: 0.00023754286
+    height: 0.00095017144
+    position: {x: 0.000022734182, y: 0.00080728414, z: -0.000008194506}
+    rotation: {x: -0.70731246, y: 0, z: -0.079524636, w: 0.7024136}
   collider_fingerIndexL:
     isMirrored: 1
     state: 0
     transform: {fileID: 4114961288842668855}
-    radius: 0.0000898894
-    height: 0.000449447
+    radius: 0.00008988874
+    height: 0.00044944367
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerMiddleL:
     isMirrored: 1
     state: 0
     transform: {fileID: 8418600334658857601}
-    radius: 0.00009819171
-    height: 0.0004909585
+    radius: 0.0000981913
+    height: 0.0004909565
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerRingL:
     isMirrored: 1
     state: 0
     transform: {fileID: 7857137870595440185}
-    radius: 0.00006699187
-    height: 0.0003349594
+    radius: 0.00006699201
+    height: 0.00033496003
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerLittleL:
     isMirrored: 1
     state: 0
     transform: {fileID: 3939360399094425349}
-    radius: 0.00006245418
-    height: 0.0003122709
+    radius: 0.00006245368
+    height: 0.00031226838
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerIndexR:
     isMirrored: 1
     state: 0
     transform: {fileID: 116981351970642571}
-    radius: 0.0000898887
-    height: 0.00044944347
+    radius: 0.00008988875
+    height: 0.00044944376
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerMiddleR:
     isMirrored: 1
     state: 0
     transform: {fileID: 8765682955876189395}
-    radius: 0.000098191515
-    height: 0.0004909576
+    radius: 0.00009819132
+    height: 0.0004909566
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerRingR:
     isMirrored: 1
     state: 0
     transform: {fileID: 1510899563417515397}
-    radius: 0.00006699238
-    height: 0.0003349619
+    radius: 0.00006699193
+    height: 0.00033495965
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerLittleR:
     isMirrored: 1
     state: 0
     transform: {fileID: 904776832859149725}
-    radius: 0.00006245338
-    height: 0.0003122669
+    radius: 0.000062452775
+    height: 0.00031226387
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   enableFaceTracking: 0
