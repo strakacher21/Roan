@@ -104,276 +104,6 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: v2/LipSyncTrackingActive
-    valueType: 2
-    saved: 1
-    defaultValue: 1
-    networkSynced: 1
-    bitWidth: 1
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeTrackingActive
-    valueType: 2
-    saved: 1
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 1
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeX
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeY
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/LipTrackingActive
-    valueType: 2
-    saved: 1
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 1
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/JawOpen
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/LipFunnel
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/LipPucker
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthClosed
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthStretch
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthUpperUpLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthUpperUpRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthLowerDownLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthLowerDownRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthRaiserLower
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/TongueOut
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeSquintLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeSquintRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/NoseSneerLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/NoseSneerRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/SmileFrownLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/SmileFrownRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/JawX
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/JawZ
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/MouthX
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeLidLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/EyeLidRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/BrowExpressionLeft
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/BrowExpressionRight
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: v2/CheekPuffSuck
-    valueType: 1
-    saved: 0
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
   - name: VRCEmote
     valueType: 0
     saved: 0
@@ -524,6 +254,33 @@ MonoBehaviour:
     defaultValue: 0
     networkSynced: 0
     bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: NativeFaceTracking
+    valueType: 2
+    saved: 1
+    defaultValue: 1
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: NativeEyeTracking
+    valueType: 2
+    saved: 1
+    defaultValue: 1
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: NativeLipSync
+    valueType: 2
+    saved: 1
+    defaultValue: 1
+    networkSynced: 1
+    bitWidth: 8
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0

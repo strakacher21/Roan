@@ -1575,7 +1575,7 @@ MonoBehaviour:
     eyeMovement:
       confidence: 0.2
       excitement: 0.8
-    eyeGazeMode: 2
+    eyeGazeMode: 0
     leftEye: {fileID: 6943342513899499238}
     rightEye: {fileID: 7054098430902567880}
     eyesLookingStraight:
@@ -1598,7 +1598,7 @@ MonoBehaviour:
       linked: 1
       left: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
       right: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
-    eyelidType: 2
+    eyelidType: 3
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
     lowerLeftEyelid: {fileID: 0}
@@ -2958,8 +2958,8 @@ MonoBehaviour:
   faceTrackingMeshes:
   - {fileID: 6285505686932134747}
   faceTrackingBlendshapesSetList:
-  - setName: Roan
-    setWeight: 1
+  - setName: '[Native] Face'
+    setWeight: 0
     faceTrackingBlendshapeNames:
     - 
     - 
@@ -2971,26 +2971,26 @@ MonoBehaviour:
     - 
     - 
     - 
-    - v2/EyeDilationLeft
-    - v2/EyeDilationRight
-    - v2/EyeConstrictLeft
-    - v2/EyeConstrictRight
-    - v2/CheekSquintRight
-    - v2/CheekSquintLeft
-    - v2/EyeWideRight
-    - v2/EyeWideLeft
-    - 
-    - 
-    - v2/BrowDownRight
-    - v2/BrowDownLeft
-    - v2/BrowUpRight
-    - v2/BrowUpLeft
     - 
     - 
     - 
     - 
     - 
     - 
+    - 
+    - 
+    - v2/BrowPinchRight
+    - v2/BrowPinchLeft
+    - v2/BrowLowererRight
+    - v2/BrowLowererLeft
+    - v2/BrowInnerUpRight
+    - v2/BrowInnerUpLeft
+    - v2/BrowOuterUpRight
+    - v2/BrowOuterUpLeft
+    - v2/NasalDilationRight
+    - v2/NasalDilationLeft
+    - v2/NasalConstrictRight
+    - v2/NasalConstrictLeft
     - v2/CheekSquintRight
     - v2/CheekSquintLeft
     - v2/CheekPuffRight
@@ -3002,52 +3002,532 @@ MonoBehaviour:
     - v2/JawLeft
     - v2/JawForward
     - v2/JawBackward
-    - 
-    - 
+    - v2/JawClench
+    - v2/JawMandibleRaise
     - v2/MouthClosed
     - v2/LipSuckUpperRight
     - v2/LipSuckUpperLeft
     - v2/LipSuckLowerRight
     - v2/LipSuckLowerLeft
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
+    - v2/LipSuckCornerRight
+    - v2/LipSuckCornerLeft
+    - v2/LipFunnelUpperRight
+    - v2/LipFunnelUpperLeft
+    - v2/LipFunnelLowerRight
+    - v2/LipFunnelLowerLeft
+    - v2/LipPuckerUpperRight
+    - v2/LipPuckerUpperLeft
+    - v2/LipPuckerLowerRight
+    - v2/LipPuckerLowerLeft
     - v2/MouthUpperUpRight
     - v2/MouthUpperUpLeft
-    - 
-    - 
+    - v2/MouthUpperDeepenRight
+    - v2/MouthUpperDeepenLeft
     - v2/NoseSneerRight
-    - v2/NoseSneerRight
+    - v2/NoseSneerLeft
     - v2/MouthLowerDownRight
     - v2/MouthLowerDownLeft
-    - 
-    - 
-    - 
-    - 
-    - v2/MouthSmileRight
-    - v2/MouthSmileLeft
-    - 
-    - 
+    - v2/MouthUpperRight
+    - v2/MouthUpperLeft
+    - v2/MouthLowerRight
+    - v2/MouthLowerLeft
+    - v2/MouthCornerPullRight
+    - v2/MouthCornerPullLeft
+    - v2/MouthCornerSlantRight
+    - v2/MouthCornerSlantLeft
     - v2/MouthFrownRight
     - v2/MouthFrownLeft
     - v2/MouthStretchRight
     - v2/MouthStretchLeft
-    - 
-    - 
+    - v2/MouthDimpleRight
+    - v2/MouthDimpleLeft
     - v2/MouthRaiserUpper
     - v2/MouthRaiserLower
-    - 
-    - 
-    - 
-    - 
+    - v2/MouthPressRight
+    - v2/MouthPressLeft
+    - v2/MouthTightenerRight
+    - v2/MouthTightenerLeft
     - v2/TongueOut
+    - v2/TongueUp
+    - v2/TongueDown
+    - v2/TongueRight
+    - v2/TongueLeft
+    - v2/TongueRoll
+    - v2/TongueBendDown
+    - v2/TongueCurlUp
+    - v2/TongueSquish
+    - v2/TongueFlat
+    - v2/TongueTwistRight
+    - v2/TongueTwistLeft
+    - v2/SoftPalateClose
+    - v2/ThroatSwallow
+    - v2/NeckFlexRight
+    - v2/NeckFlexLeft
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - setName: '[Native] Eyes'
+    setWeight: 0
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - v2/EyeClosedRight
+    - v2/EyeClosedLeft
+    - v2/EyeDilationRight
+    - v2/EyeDilationLeft
+    - v2/EyeConstrictRight
+    - v2/EyeConstrictLeft
+    - v2/EyeSquintRight
+    - v2/EyeSquintLeft
+    - v2/EyeWideRight
+    - v2/EyeWideLeft
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - setName: '[Native] Lips'
+    setWeight: 0
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
     - 
     - 
     - 
