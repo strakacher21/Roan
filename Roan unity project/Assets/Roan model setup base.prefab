@@ -140,7 +140,7 @@ MonoBehaviour:
   - worried
   - curious
   - down
-  createEyeTracking: 1
+  createEyeTracking: 0
   UseSameEyeAnimationsForBothEyes: 1
   maxEyeMotionValue: 0.5
   EyeLeftMask: {fileID: 31900000, guid: 66094741a9a9e9a4eb478890a4125eb4, type: 2}
@@ -164,7 +164,7 @@ MonoBehaviour:
   - FaceToggleActive
   - contact/confuse
   - AFK
-  createFaceTracking: 1
+  createFaceTracking: 0
   MirrorFTparams: 0
   createFTLipSyncControl: 1
   lipSyncName: LipSyncTrackingActive
@@ -265,7 +265,7 @@ MonoBehaviour:
   - {fileID: 7400000, guid: 26f53419730baba4fa8e37c41e9a4921, type: 2}
   - {fileID: 7400000, guid: 3f0a3c8792a34184b864b7c4c82b0722, type: 2}
   - {fileID: 7400000, guid: 19bc73ff33d8d3e48a376ebe0c2349cc, type: 2}
-  createOSCsmooth: 1
+  createOSCsmooth: 0
   localSmoothness: 0.1
   remoteSmoothness: 0.7
   createShapePreferences: 0
@@ -1540,7 +1540,7 @@ MonoBehaviour:
   ViewPosition: {x: 0, y: 1.730821, z: 0.05279887}
   Animations: 0
   ScaleIPD: 1
-  lipSync: 3
+  lipSync: 5
   lipSyncJawBone: {fileID: 0}
   lipSyncJawClosed: {x: 0, y: 0, z: 0, w: 1}
   lipSyncJawOpen: {x: 0, y: 0, z: 0, w: 1}
@@ -1598,7 +1598,7 @@ MonoBehaviour:
       linked: 1
       left: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
       right: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
-    eyelidType: 2
+    eyelidType: 3
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
     lowerLeftEyelid: {fileID: 0}
@@ -2953,10 +2953,731 @@ MonoBehaviour:
     height: 0.00031226387
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
-  enableFaceTracking: 0
-  useAllTrackingKeys: 0
-  faceTrackingMeshes: []
-  faceTrackingBlendshapesSetList: []
+  enableFaceTracking: 1
+  useAllTrackingKeys: 1
+  faceTrackingMeshes:
+  - {fileID: 6285505686932134747}
+  faceTrackingBlendshapesSetList:
+  - setName: '[Native] Face'
+    setWeight: 0
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - v2/BrowPinchRight
+    - v2/BrowPinchLeft
+    - v2/BrowLowererRight
+    - v2/BrowLowererLeft
+    - v2/BrowInnerUpRight
+    - v2/BrowInnerUpLeft
+    - v2/BrowOuterUpRight
+    - v2/BrowOuterUpLeft
+    - v2/NasalDilationRight
+    - v2/NasalDilationLeft
+    - v2/NasalConstrictRight
+    - v2/NasalConstrictLeft
+    - v2/CheekSquintRight
+    - v2/CheekSquintLeft
+    - v2/CheekPuffRight
+    - v2/CheekPuffLeft
+    - v2/CheekSuckRight
+    - v2/CheekSuckLeft
+    - v2/JawOpen
+    - v2/JawRight
+    - v2/JawLeft
+    - v2/JawForward
+    - v2/JawBackward
+    - v2/JawClench
+    - v2/JawMandibleRaise
+    - v2/MouthClosed
+    - v2/LipSuckUpperRight
+    - v2/LipSuckUpperLeft
+    - v2/LipSuckLowerRight
+    - v2/LipSuckLowerLeft
+    - v2/LipSuckCornerRight
+    - v2/LipSuckCornerLeft
+    - v2/LipFunnelUpperRight
+    - v2/LipFunnelUpperLeft
+    - v2/LipFunnelLowerRight
+    - v2/LipFunnelLowerLeft
+    - v2/LipPuckerUpperRight
+    - v2/LipPuckerUpperLeft
+    - v2/LipPuckerLowerRight
+    - v2/LipPuckerLowerLeft
+    - v2/MouthUpperUpRight
+    - v2/MouthUpperUpLeft
+    - v2/MouthUpperDeepenRight
+    - v2/MouthUpperDeepenLeft
+    - v2/NoseSneerRight
+    - v2/NoseSneerLeft
+    - v2/MouthLowerDownRight
+    - v2/MouthLowerDownLeft
+    - v2/MouthUpperRight
+    - v2/MouthUpperLeft
+    - v2/MouthLowerRight
+    - v2/MouthLowerLeft
+    - v2/MouthCornerPullRight
+    - v2/MouthCornerPullLeft
+    - v2/MouthCornerSlantRight
+    - v2/MouthCornerSlantLeft
+    - v2/MouthFrownRight
+    - v2/MouthFrownLeft
+    - v2/MouthStretchRight
+    - v2/MouthStretchLeft
+    - v2/MouthDimpleRight
+    - v2/MouthDimpleLeft
+    - v2/MouthRaiserUpper
+    - v2/MouthRaiserLower
+    - v2/MouthPressRight
+    - v2/MouthPressLeft
+    - v2/MouthTightenerRight
+    - v2/MouthTightenerLeft
+    - v2/TongueOut
+    - v2/TongueUp
+    - v2/TongueDown
+    - v2/TongueRight
+    - v2/TongueLeft
+    - v2/TongueRoll
+    - v2/TongueBendDown
+    - v2/TongueCurlUp
+    - v2/TongueSquish
+    - v2/TongueFlat
+    - v2/TongueTwistRight
+    - v2/TongueTwistLeft
+    - v2/SoftPalateClose
+    - v2/ThroatSwallow
+    - v2/NeckFlexRight
+    - v2/NeckFlexLeft
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - setName: '[Native] Eyes'
+    setWeight: 0
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - v2/EyeClosedRight
+    - v2/EyeClosedLeft
+    - v2/EyeDilationRight
+    - v2/EyeDilationLeft
+    - v2/EyeConstrictRight
+    - v2/EyeConstrictLeft
+    - v2/EyeSquintRight
+    - v2/EyeSquintLeft
+    - v2/EyeWideRight
+    - v2/EyeWideLeft
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  - setName: '[Native] Lips'
+    setWeight: 0
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - viseme/sil
+    - viseme/PP
+    - viseme/FF
+    - viseme/TH
+    - viseme/DD
+    - viseme/kk
+    - viseme/CH
+    - viseme/SS
+    - viseme/nn
+    - viseme/RR
+    - viseme/aa
+    - viseme/E
+    - viseme/ih
+    - viseme/oh
+    - viseme/ou
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
   faceTrackingParameterBehaviors: []
   visemeDampenMode: 0
   visemeDampenAmount: 0

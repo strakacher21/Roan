@@ -14,31 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Parameters: {fileID: 11400000, guid: 6a93b3714f16ad446b02f56ad3e99a89, type: 2}
   controls:
-  - name: <b><color=red>LipSync
-    icon: {fileID: 2800000, guid: a42538ca5756dad4db284c0c854ba23a, type: 3}
-    type: 102
-    parameter:
-      name: v2/LipSyncTrackingActive
-    value: 1
-    style: 0
-    subMenu: {fileID: 0}
-    subParameters: []
-    labels: []
-  - name: <b><color=green>Eye Tracking Active
-    icon: {fileID: 2800000, guid: 6c8d8a07108bac04f9fc4f2fb1627b35, type: 3}
-    type: 102
-    parameter:
-      name: v2/EyeTrackingActive
-    value: 1
-    style: 0
-    subMenu: {fileID: 0}
-    subParameters: []
-    labels: []
-  - name: <b><color=green>Lip Tracking Active
+  - name: <b><color=green>Face Tracking
     icon: {fileID: 2800000, guid: 188ece82396f1874389dc4228784149d, type: 3}
     type: 102
     parameter:
-      name: v2/LipTrackingActive
+      name: NativeFaceTracking
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b><color=green>Eye Tracking
+    icon: {fileID: 2800000, guid: 6c8d8a07108bac04f9fc4f2fb1627b35, type: 3}
+    type: 102
+    parameter:
+      name: NativeEyeTracking
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b><color=green>LipSync
+    icon: {fileID: 2800000, guid: a42538ca5756dad4db284c0c854ba23a, type: 3}
+    type: 102
+    parameter:
+      name: NativeLipSync
     value: 1
     style: 0
     subMenu: {fileID: 0}
