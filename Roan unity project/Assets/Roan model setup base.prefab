@@ -1598,7 +1598,7 @@ MonoBehaviour:
       linked: 1
       left: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
       right: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
-    eyelidType: 2
+    eyelidType: 3
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
     lowerLeftEyelid: {fileID: 0}
@@ -1640,7 +1640,7 @@ MonoBehaviour:
         left: {x: 0, y: 0, z: 0, w: 0}
         right: {x: 0, y: 0, z: 0, w: 0}
     eyelidsSkinnedMesh: {fileID: 6285505686932134747}
-    eyelidsBlendshapes: 0d0000000e00000011000000
+    eyelidsBlendshapes: 
   customizeAnimationLayers: 1
   baseAnimationLayers:
   - isEnabled: 0
@@ -3103,7 +3103,7 @@ MonoBehaviour:
     - 1
     - 1
     - 1
-    - 1
+    - 0.25
     - 1
     - 1
     - 1
@@ -3209,8 +3209,8 @@ MonoBehaviour:
     - 
     - 
     - 
-    - 
-    - 
+    - v2/EyeClosedRight
+    - v2/EyeClosedLeft
     - v2/EyeDilationRight
     - v2/EyeDilationLeft
     - v2/EyeConstrictRight

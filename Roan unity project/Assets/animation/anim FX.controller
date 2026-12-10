@@ -421,7 +421,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1109 &-7464015038763496541
 AnimatorTransition:
   m_ObjectHideFlags: 1
@@ -681,7 +681,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!114 &-6789895752772155000
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -1878,7 +1878,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1107 &-1601360879069875461
 AnimatorStateMachine:
   serializedVersion: 6
@@ -1927,7 +1927,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 0}
+  m_Motion: {fileID: 7400000, guid: 5ccecb5404164cc99631ff116ac9abc1, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -2297,7 +2297,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1101 &-80334420907315307
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -2833,7 +2833,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1101 &535483855525912330
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -3223,7 +3223,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1102 &2192605755402820818
 AnimatorState:
   serializedVersion: 6
@@ -3438,7 +3438,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1102 &2748528206906311102
 AnimatorState:
   serializedVersion: 6
@@ -3705,7 +3705,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1101 &4253634250106444709
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -3782,7 +3782,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!114 &4527161005458962472
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -3864,7 +3864,7 @@ MonoBehaviour:
     sourceMax: 1
     destMin: 0
     destMax: 1
-    lerpSpeed: 0.1
+    lerpSpeed: 0
 --- !u!1109 &4779593897247580312
 AnimatorTransition:
   m_ObjectHideFlags: 1
@@ -4045,7 +4045,7 @@ MonoBehaviour:
   trackingRightFoot: 0
   trackingLeftFingers: 0
   trackingRightFingers: 0
-  trackingEyes: 0
+  trackingEyes: 2
   trackingMouth: 0
   debugString: Roan eyes tracking False
 --- !u!114 &5223224579026970071
