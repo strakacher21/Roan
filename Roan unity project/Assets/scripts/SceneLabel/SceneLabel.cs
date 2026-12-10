@@ -1,4 +1,4 @@
-﻿#if UNITY_EDITOR
+#if UNITY_EDITOR
 
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -10,7 +10,7 @@ public class SceneLabel
     private const string PrefKey = "SceneLabel_SwitcherAssetPath";
 
     private static SceneSwitcherAsset _switcherAsset;
-    private static bool _searchedOnce;
+    private static double _nextAssetSearch;
     private static GUIStyle _style;
 
     private static GUIStyle Style => _style ??= new GUIStyle
@@ -81,7 +81,12 @@ public class SceneLabel
     private static void EnsureSwitcherAssetLoaded()
     {
         if (_switcherAsset != null) return;
-        if (_searchedOnce) return;
+
+        // AssetDatabase may still be importing when the domain reload happens.
+        // Retry instead of permanently giving up on the first empty search.
+        double now = EditorApplication.timeSinceStartup;
+        if (now < _nextAssetSearch) return;
+        _nextAssetSearch = now + 1.0;
 
         string path = EditorPrefs.GetString(PrefKey, "");
 
@@ -91,9 +96,7 @@ public class SceneLabel
         if (_switcherAsset == null)
         {
             EditorPrefs.DeleteKey(PrefKey);
-            // avoid scanning the project on every sceneview repaint if the asset was not found
             string[] guids = AssetDatabase.FindAssets("t:SceneSwitcherAsset");
-            _searchedOnce = true;
             if (guids == null || guids.Length == 0) return;
 
             path = AssetDatabase.GUIDToAssetPath(guids[0]);

@@ -1598,7 +1598,7 @@ MonoBehaviour:
       linked: 1
       left: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
       right: {x: -0.27059805, y: -0.65328145, z: -0.65328145, w: 0.27059805}
-    eyelidType: 3
+    eyelidType: 2
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
     lowerLeftEyelid: {fileID: 0}
@@ -3209,8 +3209,8 @@ MonoBehaviour:
     - 
     - 
     - 
-    - v2/EyeClosedRight
-    - v2/EyeClosedLeft
+    - 
+    - 
     - v2/EyeDilationRight
     - v2/EyeDilationLeft
     - v2/EyeConstrictRight

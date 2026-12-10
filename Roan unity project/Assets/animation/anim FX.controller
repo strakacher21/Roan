@@ -4045,7 +4045,7 @@ MonoBehaviour:
   trackingRightFoot: 0
   trackingLeftFingers: 0
   trackingRightFingers: 0
-  trackingEyes: 2
+  trackingEyes: 0
   trackingMouth: 0
   debugString: Roan eyes tracking False
 --- !u!114 &5223224579026970071
