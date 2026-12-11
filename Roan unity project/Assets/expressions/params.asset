@@ -257,30 +257,3 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: NativeFaceTracking
-    valueType: 2
-    saved: 1
-    defaultValue: 1
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: NativeEyeTracking
-    valueType: 2
-    saved: 1
-    defaultValue: 1
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: NativeLipSync
-    valueType: 2
-    saved: 1
-    defaultValue: 1
-    networkSynced: 1
-    bitWidth: 8
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0

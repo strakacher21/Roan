@@ -7,7 +7,7 @@ AvatarMask:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: mask fx
-  m_Mask: 00000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_Mask: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
   m_Elements:
   - m_Path: 
     m_Weight: 1
@@ -50,13 +50,13 @@ AvatarMask:
   - m_Path: rig/hip/belly/chest/neck/head/ear.1.R/ear.2.R/ear.3.R/ear.3.R_end
     m_Weight: 0
   - m_Path: rig/hip/belly/chest/neck/head/eye.L
-    m_Weight: 1
+    m_Weight: 0
   - m_Path: rig/hip/belly/chest/neck/head/eye.L/eye.L_end
-    m_Weight: 1
+    m_Weight: 0
   - m_Path: rig/hip/belly/chest/neck/head/eye.R
-    m_Weight: 1
+    m_Weight: 0
   - m_Path: rig/hip/belly/chest/neck/head/eye.R/eye.R_end
-    m_Weight: 1
+    m_Weight: 0
   - m_Path: rig/hip/belly/chest/neck/head/hair
     m_Weight: 0
   - m_Path: rig/hip/belly/chest/neck/head/hair/hair_end
