@@ -78,23 +78,17 @@ MonoBehaviour:
     clothEntries:
     - clothName: T-shirt
       invertAnimation: 1
-    - clothName: jacket
-      invertAnimation: 1
     - clothName: sweater
       invertAnimation: 1
   - layerName: cloth/lower_body
     clothEntries:
     - clothName: shorts
       invertAnimation: 1
-    - clothName: pants
-      invertAnimation: 1
     - clothName: jeans
       invertAnimation: 1
   - layerName: cloth/hats
     clothEntries:
     - clothName: panama
-      invertAnimation: 0
-    - clothName: cap
       invertAnimation: 0
   - layerName: items/glasses
     clothEntries:
@@ -2943,7 +2937,7 @@ MonoBehaviour:
   faceTrackingMeshes:
   - {fileID: 6285505686932134747}
   faceTrackingBlendshapesSetList:
-  - setName: 'Full Face Tracking'
+  - setName: Full Face Tracking
     setWeight: 1
     faceTrackingBlendshapeNames:
     - 
@@ -3185,7 +3179,7 @@ MonoBehaviour:
     - 1
   faceTrackingParameterBehaviors: []
   visemeDampenMode: 0
-  visemeDampenAmount: 0
+  visemeDampenAmount: 0.25
 --- !u!114 &192166115873691097
 MonoBehaviour:
   m_ObjectHideFlags: 0

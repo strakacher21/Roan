@@ -32,6 +32,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Roan eyes
+    second: {fileID: 2100000, guid: 375c1a6b15eccbd4b89438dc47e4585f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Roan foot material
     second: {fileID: 2100000, guid: 5f590621b5b0f974784fa8597796e79c, type: 2}
   - first:
@@ -64,6 +69,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Roan material (old)
     second: {fileID: 2100000, guid: bccec66fecd9f114698a2a758a1024e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Roan outer eyes
+    second: {fileID: 2100000, guid: 949ba27fe4848e9449e25ab049209d77, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule

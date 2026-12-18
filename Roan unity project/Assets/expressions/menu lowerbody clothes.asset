@@ -24,16 +24,6 @@ MonoBehaviour:
     subMenu: {fileID: 0}
     subParameters: []
     labels: []
-  - name: <b><color=orange>Pants
-    icon: {fileID: 2800000, guid: e9e37fa9c072f6a42aed5b43f93887d1, type: 3}
-    type: 102
-    parameter:
-      name: cloth/toggle/pants
-    value: 1
-    style: 0
-    subMenu: {fileID: 0}
-    subParameters: []
-    labels: []
   - name: <b><color=orange>Shorts
     icon: {fileID: 2800000, guid: dfd4967aa395b91489e6dbefab5d0739, type: 3}
     type: 102
