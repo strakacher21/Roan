@@ -21,7 +21,7 @@ MonoBehaviour:
       name: 
     value: 1
     style: 0
-    subMenu: {fileID: 11400000, guid: 5907a2dd898809d4c8a5ef30f3885f73, type: 2}
+    subMenu: {fileID: 0}
     subParameters:
     - name: pref/color/Round_glasses_shade/slider/pcol
     labels: []
