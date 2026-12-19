@@ -1,7 +1,29 @@
 {
   "addon_version": "1.0.16",
-  "last_session_id": "",
-  "last_write_utc": 1797668212.1229088,
-  "pc2_entries": [],
+  "last_session_id": "a2c93c6bb272",
+  "last_write_utc": 1797700149.1860168,
+  "pc2_entries": [
+    {
+      "filename": "11c44e57-adb9-4edc-ba50-63415d30ff0c.pc2",
+      "frame_count": 23,
+      "object_uuid": "",
+      "sha256": "cd3b22e7c9e432d98ae100f273b2803844a3916b59e710cea378fe3c5d2fc023",
+      "size_bytes": 1692464
+    },
+    {
+      "filename": "13321c93-ef1a-4082-ae48-6208c17e1506_staticdeform.pc2",
+      "frame_count": 1,
+      "object_uuid": "",
+      "sha256": "2fb0674f9901a2d9179d54d86488c324d3292f495270141a9d841bf025797a52",
+      "size_bytes": 72684
+    },
+    {
+      "filename": "6ec88829-1161-4dde-8702-a8081b9976e2_staticdeform.pc2",
+      "frame_count": 1,
+      "object_uuid": "",
+      "sha256": "280752a3270c1b1f72f2bd1a5f0fdcfd5150cc530aab46c95f36ce101a8e321c",
+      "size_bytes": 203340
+    }
+  ],
   "schema_version": 1
 }

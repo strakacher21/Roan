@@ -94,6 +94,10 @@ MonoBehaviour:
     clothEntries:
     - clothName: round_glasses
       invertAnimation: 1
+  - layerName: neck/items/scurf
+    clothEntries:
+    - clothName: scurf
+      invertAnimation: 0
   createColorCustomization: 1
   ColorProfiles:
   - name: Round_glasses_shade

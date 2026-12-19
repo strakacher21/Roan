@@ -87,6 +87,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Roan scurf
+    second: {fileID: 2100000, guid: b7db6531bbaee3d4b9a252e4a2b36d2b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Roan shader
     second: {fileID: 2100000, guid: bccec66fecd9f114698a2a758a1024e6, type: 2}
   - first:
@@ -124,6 +129,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Roan vertex shader
     second: {fileID: 2100000, guid: bccec66fecd9f114698a2a758a1024e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: scurf
+    second: {fileID: 2100000, guid: b7db6531bbaee3d4b9a252e4a2b36d2b, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
