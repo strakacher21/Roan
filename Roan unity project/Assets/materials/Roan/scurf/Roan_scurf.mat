@@ -56,7 +56,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _GlossMap:
         m_Texture: {fileID: 2800000, guid: 70e4b82094d3a154aaa09ea9ecd634e6, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Scale: {x: 15, y: 15}
         m_Offset: {x: 0, y: 0}
     - _HueShiftMask:
         m_Texture: {fileID: 0}
@@ -84,7 +84,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
         m_Texture: {fileID: 2800000, guid: c043bd9747ba15e4e9800e68b536a90d, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Scale: {x: 15, y: 15}
         m_Offset: {x: 0, y: 0}
     - _ParallaxMap:
         m_Texture: {fileID: 0}

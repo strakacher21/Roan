@@ -470,6 +470,11 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: -0.000000058292052
       objectReference: {fileID: 0}
+    - target: {fileID: 3636327322476180505, guid: eb740f0e558e17a4489fdfb72251b859,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: eb740f0e558e17a4489fdfb72251b859,
         type: 3}
       propertyPath: m_CullingMode
@@ -536,6 +541,14 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 2050087987731823984}
+    - targetCorrespondingSourceObject: {fileID: -291099701024493201, guid: eb740f0e558e17a4489fdfb72251b859,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5126176777173102999}
+    - targetCorrespondingSourceObject: {fileID: 3636327322476180505, guid: eb740f0e558e17a4489fdfb72251b859,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6594570419159810740}
     - targetCorrespondingSourceObject: {fileID: -7320413641165329225, guid: eb740f0e558e17a4489fdfb72251b859,
         type: 3}
       insertIndex: -1
@@ -771,7 +784,7 @@ MonoBehaviour:
   foldout_gizmos: 0
   version: 1
   integrationType: 1
-  rootTransform: {fileID: 7397875090629724055}
+  rootTransform: {fileID: 0}
   ignoreTransforms: []
   ignoreOtherPhysBones: 0
   endpointPosition: {x: 0, y: 0, z: 0}
@@ -827,32 +840,14 @@ MonoBehaviour:
   radius: 0.00035
   radiusCurve:
     serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0.15
-      inSlope: 0.85
-      outSlope: 0.85
-      tangentMode: 34
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 1
-      inSlope: 0.85
-      outSlope: 0.85
-      tangentMode: 34
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0
+    m_Curve: []
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
   colliders:
   - {fileID: 1410582183335346786}
-  - {fileID: 4630427921662663161}
-  - {fileID: 4838223036633165102}
+  - {fileID: 5126176777173102999}
+  - {fileID: 6594570419159810740}
   limitType: 1
   maxAngleX: 85
   maxAngleXCurve:
@@ -981,12 +976,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 4727413456578233865}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &1694591271764858969 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6205749959295950416, guid: eb740f0e558e17a4489fdfb72251b859,
-    type: 3}
-  m_PrefabInstance: {fileID: 4727413456578233865}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1782010271883283104 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -2800713833578230615, guid: eb740f0e558e17a4489fdfb72251b859,
@@ -1073,6 +1062,37 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 4727413456578233865}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &4210561227925567334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -291099701024493201, guid: eb740f0e558e17a4489fdfb72251b859,
+    type: 3}
+  m_PrefabInstance: {fileID: 4727413456578233865}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5126176777173102999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4210561227925567334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631200402, guid: 2a2c05204084d904aa4945ccff20d8e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rootTransform: {fileID: 0}
+  shapeType: 1
+  insideBounds: 0
+  radius: 0.00065
+  height: 0.003047672
+  position: {x: 0, y: 0.001523836, z: 0}
+  rotation: {x: 0, y: 0, z: 0, w: 1}
+  bonesAsSpheres: 0
+  globalCollision: 0
+  globalCollisionAllowSelf: 1
+  globalCollisionAllowOthers: 1
+  globalCollisionFlags: 0
+  _globalCollisionSerializationVersion: 1
 --- !u!1 &4416218633805751890 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8994438386941730907, guid: eb740f0e558e17a4489fdfb72251b859,
@@ -1281,7 +1301,7 @@ MonoBehaviour:
   foldout_gizmos: 0
   version: 1
   integrationType: 1
-  rootTransform: {fileID: 1694591271764858969}
+  rootTransform: {fileID: 0}
   ignoreTransforms: []
   ignoreOtherPhysBones: 0
   endpointPosition: {x: 0, y: 0, z: 0}
@@ -1337,13 +1357,33 @@ MonoBehaviour:
   radius: 0.00035
   radiusCurve:
     serializedVersion: 2
-    m_Curve: []
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.1
+      inSlope: 0.9
+      outSlope: 0.9
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.9
+      outSlope: 0.9
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
   colliders:
   - {fileID: 1410582183335346786}
-  - {fileID: 4630427921662663161}
+  - {fileID: 5126176777173102999}
+  - {fileID: 6594570419159810740}
+  - {fileID: 4838223036633165102}
   - {fileID: 4838223036633165102}
   limitType: 1
   maxAngleX: 85
@@ -4109,12 +4149,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 4727413456578233865}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &7397875090629724055 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -6399143041037418082, guid: eb740f0e558e17a4489fdfb72251b859,
-    type: 3}
-  m_PrefabInstance: {fileID: 4727413456578233865}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &7470383018800433302 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2753674900279037599, guid: eb740f0e558e17a4489fdfb72251b859,
@@ -4481,6 +4515,37 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 4727413456578233865}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8353597947455353360 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3636327322476180505, guid: eb740f0e558e17a4489fdfb72251b859,
+    type: 3}
+  m_PrefabInstance: {fileID: 4727413456578233865}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6594570419159810740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8353597947455353360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631200402, guid: 2a2c05204084d904aa4945ccff20d8e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rootTransform: {fileID: 0}
+  shapeType: 1
+  insideBounds: 0
+  radius: 0.00065
+  height: 0.0030476712
+  position: {x: 0, y: 0.0015238356, z: 0}
+  rotation: {x: 0, y: 0, z: 0, w: 1}
+  bonesAsSpheres: 0
+  globalCollision: 0
+  globalCollisionAllowSelf: 1
+  globalCollisionAllowOthers: 1
+  globalCollisionFlags: 0
+  _globalCollisionSerializationVersion: 1
 --- !u!4 &8418600334658857601 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -5381866307833811832, guid: eb740f0e558e17a4489fdfb72251b859,
