@@ -16,26 +16,14 @@ MonoBehaviour:
   - texture: {fileID: 2800000, guid: a8dcd06702de85f4f8bde31a33d6e748, type: 3}
     maxSize: 2048
     compression: 2
-  - texture: {fileID: 2800000, guid: 6ab58b32abac0ff45a16be55e7f6d121, type: 3}
-    maxSize: 2048
-    compression: 2
   - texture: {fileID: 2800000, guid: c81609a5d6582f342930f7dcd8cf67b0, type: 3}
     maxSize: 2048
-    compression: 2
-  - texture: {fileID: 2800000, guid: 16967e17bbcbfc347bab4407c8a0d776, type: 3}
-    maxSize: 1024
     compression: 2
   - texture: {fileID: 2800000, guid: 107f3577c9b34e44c8d949b7f047c3ea, type: 3}
     maxSize: 4096
     compression: 2
   - texture: {fileID: 2800000, guid: 6fbe309b209e11d42a02ec67a236df19, type: 3}
     maxSize: 2048
-    compression: 2
-  - texture: {fileID: 2800000, guid: 7b7524945c89abf429c4269ade53252d, type: 3}
-    maxSize: 2048
-    compression: 2
-  - texture: {fileID: 2800000, guid: 5b1168a996972c845a1e82e02c5ae98d, type: 3}
-    maxSize: 1024
     compression: 2
   - texture: {fileID: 2800000, guid: 385cf3f4a47e3754187ad8cdc8267284, type: 3}
     maxSize: 2048
@@ -46,12 +34,18 @@ MonoBehaviour:
   - texture: {fileID: 2800000, guid: 3684ae4f0095481d81535769a551e176, type: 3}
     maxSize: 1024
     compression: 2
-  - texture: {fileID: 2800000, guid: ff91b63b5b900234c99e4ab4e949f1eb, type: 3}
+  - texture: {fileID: 2800000, guid: e94a44a684992384082fae99433c1ac2, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: 0aa2d32eb05cac14898630006eeb48ec, type: 3}
+    maxSize: 1024
+    compression: 2
+  - texture: {fileID: 2800000, guid: ff285ebffd50b8b4bb074a59d84befe6, type: 3}
     maxSize: 2048
     compression: 2
-  - texture: {fileID: 2800000, guid: 62829f82d81d18246afdb6af5dc0577c, type: 3}
-    maxSize: 512
-    compression: 0
-  - texture: {fileID: 2800000, guid: 72ade34d2b159f141af3325e258d3572, type: 3}
+  - texture: {fileID: 2800000, guid: 39afa55401ea23a419ef8f8afbb9f0d6, type: 3}
     maxSize: 2048
+    compression: 2
+  - texture: {fileID: 2800000, guid: b965ef04bef066d46969b72aa30c9dbf, type: 3}
+    maxSize: 1024
     compression: 2

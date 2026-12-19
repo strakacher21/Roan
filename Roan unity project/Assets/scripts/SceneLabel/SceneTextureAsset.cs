@@ -11,15 +11,25 @@ public sealed class SceneTextureAsset : ScriptableObject
 
         public enum TextureSize
         {
+            [InspectorName("32")]
             _32 = 32,
+            [InspectorName("64")]
             _64 = 64,
+            [InspectorName("128")]
             _128 = 128,
+            [InspectorName("256")]
             _256 = 256,
+            [InspectorName("512")]
             _512 = 512,
+            [InspectorName("1024")]
             _1024 = 1024,
+            [InspectorName("2048")]
             _2048 = 2048,
+            [InspectorName("4096")]
             _4096 = 4096,
+            [InspectorName("8192")]
             _8192 = 8192,
+            [InspectorName("16384")]
             _16384 = 16384
         }
 

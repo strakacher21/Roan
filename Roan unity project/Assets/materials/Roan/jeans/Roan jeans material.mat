@@ -56,7 +56,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _GlossMap:
-        m_Texture: {fileID: 2800000, guid: 7b7524945c89abf429c4269ade53252d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 39afa55401ea23a419ef8f8afbb9f0d6, type: 3}
         m_Scale: {x: 2, y: 2}
         m_Offset: {x: 0, y: 0}
     - _HueShiftMask:
@@ -76,11 +76,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicMap:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 39afa55401ea23a419ef8f8afbb9f0d6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
-        m_Texture: {fileID: 2800000, guid: 5b1168a996972c845a1e82e02c5ae98d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 39afa55401ea23a419ef8f8afbb9f0d6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Ramp:
@@ -130,7 +130,7 @@ Material:
     - _MatcapMaskChannel: 0
     - _MatcapStrength: 1
     - _MatcapType: 0
-    - _MetallicMapChannel: 0
+    - _MetallicMapChannel: 2
     - _MetallicStrength: 0
     - _MinBrightness: 0
     - _OcclusionMapChannel: 1
