@@ -23,10 +23,10 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: cloth/toggle/jacket
+  - name: cloth/toggle/scurf
     valueType: 2
     saved: 1
-    defaultValue: 0
+    defaultValue: 1
     networkSynced: 1
     bitWidth: 1
     useCustomLerpDuration: 0
@@ -50,15 +50,6 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: cloth/toggle/pants
-    valueType: 2
-    saved: 1
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 1
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
   - name: cloth/toggle/jeans
     valueType: 2
     saved: 1
@@ -69,15 +60,6 @@ MonoBehaviour:
     customLerpDuration: 0
     flippedRepresentation: 0
   - name: cloth/toggle/panama
-    valueType: 2
-    saved: 1
-    defaultValue: 0
-    networkSynced: 1
-    bitWidth: 1
-    useCustomLerpDuration: 0
-    customLerpDuration: 0
-    flippedRepresentation: 0
-  - name: cloth/toggle/cap
     valueType: 2
     saved: 1
     defaultValue: 0
